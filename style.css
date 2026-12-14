@@ -1,0 +1,213 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+:root {
+    --text-primery: #ffffff;
+    --bg-primery: #282a2d;
+    --bg-footer: #212326;
+    --text-p: #282a47;
+}
+
+body,
+button,
+input {
+    font-family: "Raleway", sans-serif;
+}
+
+h1 {
+    font-family: "Megrim", system-ui;
+}
+
+body {
+    user-select: none;
+}
+
+.hero-section {
+    width: 100%;
+    height: 100vh;
+    background-image: url(img/photo-home.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 30px;
+}
+
+.hero-section>div {
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.hero-section>div>header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.hero-section>div>header img {
+    width: 220px;
+}
+
+
+.hero-section>div>header svg {
+    width: 35px;
+    color: var(--text-primery);
+    cursor: pointer;
+    display: flex;
+}
+
+.hero-section>div>div {
+    color: var(--text-primery);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 110px;
+}
+
+.hero-section>div>div h2 {
+    font-size: 30px;
+    font-weight: normal;
+    letter-spacing: 5px;
+}
+
+.hero-section>div>div h1 {
+    font-size: 70px;
+}
+
+.hero-section>div>div button {
+    border: 1px solid #ffffff;
+    cursor: pointer;
+    background-color: inherit;
+    padding: 20px 35px;
+    color: #ffffff;
+    font-size: 18px;
+}
+
+/* box */
+
+.box {
+    padding: 65px 45px;
+    background-color: var(--bg-primery);
+}
+
+.box>div {
+    /* container */
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.box>div>div>:first-of-type {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+.box>div>div:first-of-type h2 {
+    color: var(--text-primery);
+    font-weight: normal;
+}
+
+.box>div>div:first-of-type p {
+    width: 60%;
+    color: var(--text-primery);
+    font-size: 18px;
+    text-align: center;
+    line-height: 35px;
+    margin-left: 20%;
+}
+
+
+.box>div>div:last-of-type {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+.box>div>div:last-of-type img {
+    width: 320px;
+}
+
+.box>div>div:last-of-type>img:first-of-type {
+    margin-top: 87px;
+}
+
+/* footer */
+
+footer {
+    background-color: var(--bg-footer);
+    padding: 40px;
+}
+
+footer>div {
+    /* container */
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+footer>div>p a {
+    color: var(--bg-primery);
+}
+
+footer>div>p:hover {
+    color: var(--text-primery);
+    transition: .6s;
+}
+
+footer>div>figure {
+    margin-bottom: 45px;
+}
+
+footer>div>div span {
+    width: 80px;
+}
+
+footer>div>div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer>div>div>div {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+footer>div>div>div span {
+    width: 60px;
+    height: 60px;
+    display: block;
+    background-color: var(--text-p);
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    transition: .6s;
+}
+
+footer>div>div>div span:hover {
+    background-color: rgba(54, 52, 52, 0.645);
+}
+
+footer>div>div>div svg {
+    color: var(--text-primery);
+    width: 30px;
+}
+
+  
